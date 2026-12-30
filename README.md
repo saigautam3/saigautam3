@@ -152,7 +152,9 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add your LinkedIn URL here -->
+<a href="https://www.linkedin.com/in/sai-gautam-a07795283/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 <br/><br/>
 
