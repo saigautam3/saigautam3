@@ -114,27 +114,15 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=saigautam3&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saigautam3&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=saigautam3&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=saigautam3&theme=tokyonight&hide_border=true" width="65%"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=saigautam3&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+<p>Explore my <a href="https://github.com/saigautam3?tab=repositories">repositories</a> and GitHub contribution activity.</p>
 
 </div>
 
