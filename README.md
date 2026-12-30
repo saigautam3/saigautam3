@@ -109,7 +109,7 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 |---|---|
 | [AI Medical Image Recognition](https://github.com/saigautam3/AI-Medical-Image-Recognition) | AI-powered medical image analysis using Google Gemini Vision. |
 | [VaultX – Secure Credential Manager](https://github.com/saigautam3/VaultX-Premium-Secure-Credential-Manager) | Secure credential management platform featuring AES-256 encryption and zero-knowledge architecture. |
-| [StudentSphere](https://github.com/saigautam3/StudentSphere) | Flask and PostgreSQL-based Student Management System. |
+| [StudentSphere](https://github.com/saigautam3/StudentSphere---Student-Management-Analytics-Portal) | Flask and PostgreSQL-based Student Management System. |
 | [My Portfolio](https://saigautam-portfolio.vercel.app/) | Personal developer portfolio showcasing projects and technical skills. |
 
 ---
