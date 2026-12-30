@@ -1,11 +1,13 @@
 
-<!-- =============== HEADER =============== -->
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=Sai%20Gautam&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20%7C%20ServiceNow%20%7C%20Full-Stack%20Development&descAlignY=60&descSize=17" width="100%"/>
+<h1>👋 Hi, I'm Sai Gautam</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=4776E6&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;ServiceNow+CSA+%26+CAD+Certified;Python+%26+Full-Stack+Developer;Building+Intelligent+Digital+Solutions" alt="Typing SVG"/>
+<h3>AI & Machine Learning | ServiceNow Development | Full-Stack Engineering</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=4776E6&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Enthusiast;ServiceNow+CSA+%26+CAD+Certified;Python+%26+Full-Stack+Developer;Building+Intelligent+Digital+Solutions" alt="Typing SVG"/>
 
 <br/>
 
@@ -13,8 +15,10 @@
 <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-4776E6?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://github.com/saigautam3">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<br/><br/>
 
 </div>
 
@@ -39,7 +43,7 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 ### 🤖 AI & Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch" />
+<img src="https://skillicons.dev/icons?i=python,sklearn" />
 </p>
 
 <p>
@@ -48,6 +52,8 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square"/>
 <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square"/>
 <img src="https://img.shields.io/badge/Data%20Preprocessing-4776E6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Feature%20Engineering-6C63FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Model%20Evaluation-00897B?style=flat-square"/>
 </p>
 
 ### 💻 Programming Languages
@@ -97,14 +103,13 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 | [ParkEase](https://github.com/saigautam3/ParkEase-Smart-Parking-Management) | Smart Parking Management and Booking Platform. |
 | [Visitor Management System](https://github.com/saigautam3/Visitor-Management-System) | Visitor Registration and Access Management. |
 
-
-## 💻 Other Development Projects
+### 🤖 AI & 💻 Other Development Projects
 
 | Project | Description |
 |---|---|
-| [StudentSphere](https://github.com/saigautam3/StudentSphere) | Flask and PostgreSQL-based Student Management System. |
-| [AI Medical Image Recognition](https://github.com/saigautam3/AI-Medical-Image-Recognition) | AI-powered medical image analysis and classification using Google Gemini Vision. |
+| [AI Medical Image Recognition](https://github.com/saigautam3/AI-Medical-Image-Recognition) | AI-powered medical image analysis using Google Gemini Vision. |
 | [VaultX – Secure Credential Manager](https://github.com/saigautam3/VaultX-Premium-Secure-Credential-Manager) | Secure credential management platform featuring AES-256 encryption and zero-knowledge architecture. |
+| [StudentSphere](https://github.com/saigautam3/StudentSphere) | Flask and PostgreSQL-based Student Management System. |
 | [My Portfolio](https://saigautam-portfolio.vercel.app/) | Personal developer portfolio showcasing projects and technical skills. |
 
 ---
@@ -113,11 +118,11 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=saigautam3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=saigautam3&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saigautam3&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=saigautam3&theme=tokyonight&hide_border=true" width="65%"/>
 
@@ -151,10 +156,10 @@ Hello! I'm **Sai Gautam**, an aspiring technology professional passionate about 
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=saigautam3&label=Profile%20Views&color=4776E6&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=saigautam3&label=Profile%20Views&color=4776E6&style=flat-square" alt="Profile Views"/>
+
+<br/><br/>
 
 <h3>✨ Learning. Building. Innovating. ✨</h3>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=100&section=footer" width="100%"/>
 
 </div>
